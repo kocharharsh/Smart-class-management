@@ -40,6 +40,50 @@ SHEETS_META = [
     {"name": "4TH YEAR B",   "year": 4, "sec": "B", "branch": "COE", "lec_r": 5, "tut_r": 6, "prac_r": 7, "start_c": 5, "slot1_rows": [8, 36, 64, 92, 120, 148]},
 ]
 
+BRANCH_MAP = {
+    "C": "COE",
+    "D": "ELE",
+    "E": "EIC",
+    "F": "ECE",
+    "G": "BT",
+    "H": "MEE",
+    "I": "MEC",
+    "J": "BME",
+    "O": "ENC",
+    "P": "COPC",
+    "Q": "COPC",
+    "R": "COBS",
+    "S": "EEC",
+    "U": "CCA",
+    "V": "EVD",
+    "W": "MEC",
+    "X": "COSE",
+}
+
+def get_branch(group_id: str, year: int) -> str:
+    gid = group_id.upper().strip()
+    if gid == "LEET":
+        return "COPC"
+    m = re.match(r"^(\d)([A-Z])", gid)
+    if not m:
+        return "OTHER"
+    y = int(m.group(1))
+    letter = m.group(2)
+    if y == 1:
+        if letter == "A":
+            return "GROUP A"
+        elif letter == "B":
+            return "GROUP B"
+        else:
+            return BRANCH_MAP.get(letter, "OTHER")
+    else:
+        if letter == "A":
+            return "CHE"
+        elif letter == "B":
+            return "CIE"
+        else:
+            return BRANCH_MAP.get(letter, "OTHER")
+
 def derive_block(room_id: str) -> str:
     m = re.match(r"^([A-Za-z]+)", room_id)
     return (m.group(1).upper() + "-Block") if m else "Main"
@@ -78,7 +122,8 @@ async def run_import():
                 if g_str not in ["LECTURE", "TUTORIAL", "PRACTICAL", "DAY", "HOURS"]:
                     current_gid = g_str[:4]
                     if current_gid not in lecture_groups_map:
-                        lecture_groups_map[current_gid] = (current_gid, year, default_branch)
+                        branch_name = get_branch(current_gid, year)
+                        lecture_groups_map[current_gid] = (current_gid, year, branch_name)
                         
             if p_cell:
                 p_str = str(p_cell).strip().upper()
@@ -88,7 +133,8 @@ async def run_import():
                     if current_gid:
                         col_mappings.append((c, current_gid, tid, bid))
                         if bid not in batches_map:
-                            batches_map[bid] = (bid, current_gid, section, year, default_branch)
+                            branch_name = get_branch(current_gid, year)
+                            batches_map[bid] = (bid, current_gid, section, year, branch_name)
 
         # 2. Parse slots across days
         for day_idx, base_row in enumerate(meta["slot1_rows"]):
