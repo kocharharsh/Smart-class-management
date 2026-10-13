@@ -50,7 +50,7 @@ BRANCH_MAP = {
     "I": "MEC",
     "J": "BME",
     "O": "ENC",
-    "P": "COPC",
+    "P": "COSE",
     "Q": "COPC",
     "R": "COBS",
     "S": "EEC",
