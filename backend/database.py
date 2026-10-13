@@ -23,6 +23,14 @@ class Database:
         async with self.pool.acquire() as connection:
             return await connection.fetch(query, *args)
 
+    async def fetchrow(self, query, *args):
+        async with self.pool.acquire() as connection:
+            return await connection.fetchrow(query, *args)
+
+    async def fetchval(self, query, *args):
+        async with self.pool.acquire() as connection:
+            return await connection.fetchval(query, *args)
+
     async def execute(self, query, *args):
         async with self.pool.acquire() as connection:
             return await connection.execute(query, *args)

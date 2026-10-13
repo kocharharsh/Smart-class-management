@@ -1,6 +1,11 @@
 from pydantic import BaseModel
-from typing import Optional, List
+from typing import Optional, List, Any
 from datetime import date, time
+
+class ElectiveOption(BaseModel):
+    course_id: str
+    course_name: Optional[str] = None
+    focus_area: Optional[str] = None
 
 class TimetableEntry(BaseModel):
     timetable_id: int
@@ -16,6 +21,11 @@ class TimetableEntry(BaseModel):
     slot_no: int
     start_time: time
     end_time: time
+    is_elective: Optional[bool] = False
+    basket_name: Optional[str] = None
+    elective_options: Optional[List[ElectiveOption]] = None
+    chosen_course_id: Optional[str] = None
+    chosen_course_name: Optional[str] = None
 
 class FreeSlot(BaseModel):
     day_of_week: str
@@ -52,3 +62,15 @@ class BookingRequest(BaseModel):
 class BookingResponse(BaseModel):
     status: str
     message: str
+
+class ElectiveBasket(BaseModel):
+    basket_name: str
+    courses: List[ElectiveOption]
+
+class BatchElectivesResponse(BaseModel):
+    batch_id: str
+    canonical_batch_id: str
+    year: int
+    branch: str
+    group_id: str
+    baskets: List[ElectiveBasket]
