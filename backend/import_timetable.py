@@ -57,7 +57,7 @@ BRANCH_MAP = {
     "U": "CCA",
     "V": "EVD",
     "W": "MEC",
-    "X": "COSE",
+    "X": "AIML",
 }
 
 def get_branch(group_id: str, year: int) -> str:
