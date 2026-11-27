@@ -1,0 +1,1013 @@
+{
+  "1": {
+    "AIML": {
+      "branch": "AIML",
+      "code": "X",
+      "name": "Artificial Intelligence & Machine Learning",
+      "batches": [
+        "1X1",
+        "1X1A",
+        "1X1B",
+        "1X1C",
+        "1X1D",
+        "1X2",
+        "1X2A",
+        "1X2B",
+        "1X2C",
+        "1X2D"
+      ]
+    },
+    "BME": {
+      "branch": "BME",
+      "code": "J",
+      "name": "Biomedical Engineering",
+      "batches": [
+        "1J1",
+        "1J1A"
+      ]
+    },
+    "BT": {
+      "branch": "BT",
+      "code": "G",
+      "name": "Biotechnology",
+      "batches": [
+        "1G1",
+        "1G1A",
+        "1G1B",
+        "1G1C",
+        "1G1D"
+      ]
+    },
+    "COBS": {
+      "branch": "COBS",
+      "code": "R",
+      "name": "Computer Science & Business Systems",
+      "batches": [
+        "1R1",
+        "1R1A",
+        "1R1B",
+        "1R1C"
+      ]
+    },
+    "COE": {
+      "branch": "COE",
+      "code": "C",
+      "name": "Computer Engineering",
+      "batches": [
+        "1C1",
+        "1C1A",
+        "1C1B",
+        "1C1C",
+        "1C1D",
+        "1C1E"
+      ]
+    },
+    "ELE": {
+      "branch": "ELE",
+      "code": "D",
+      "name": "Electrical Engineering",
+      "batches": [
+        "1D1",
+        "1D1A",
+        "1D1B",
+        "1D1C",
+        "1D1D",
+        "1D1E"
+      ]
+    },
+    "GROUP A": {
+      "branch": "GROUP A",
+      "code": "A",
+      "name": "First Year Group A",
+      "batches": [
+        "1A1",
+        "1A1A",
+        "1A1B",
+        "1A1C",
+        "1A1D",
+        "1A1E",
+        "1A1F",
+        "1A1G",
+        "1A1H",
+        "1A2",
+        "1A2A",
+        "1A2B",
+        "1A2C",
+        "1A2D",
+        "1A2E",
+        "1A2F",
+        "1A2G",
+        "1A2H",
+        "1A3",
+        "1A3A",
+        "1A3B",
+        "1A3C",
+        "1A3D",
+        "1A3E",
+        "1A3F",
+        "1A3G",
+        "1A3H",
+        "1A4",
+        "1A4A",
+        "1A4B",
+        "1A4C",
+        "1A4D",
+        "1A4E",
+        "1A5",
+        "1A5A",
+        "1A5B",
+        "1A5C",
+        "1A5D",
+        "1A5E",
+        "1A6",
+        "1A6A",
+        "1A6B",
+        "1A6C",
+        "1A6D",
+        "1A6E",
+        "1A7",
+        "1A7A",
+        "1A7B",
+        "1A7C",
+        "1A7D",
+        "1A7E",
+        "1A8",
+        "1A8A",
+        "1A8B",
+        "1A8C",
+        "1A8D",
+        "1A8E",
+        "1A9",
+        "1A9A",
+        "1A9B",
+        "1A9C",
+        "1A9D",
+        "1A9E"
+      ]
+    },
+    "GROUP B": {
+      "branch": "GROUP B",
+      "code": "B",
+      "name": "First Year Group B",
+      "batches": [
+        "1B1",
+        "1B1A",
+        "1B1B",
+        "1B1C",
+        "1B1D",
+        "1B1E",
+        "1B1F",
+        "1B1G",
+        "1B1H",
+        "1B2",
+        "1B2A",
+        "1B2B",
+        "1B2C",
+        "1B2D",
+        "1B2E",
+        "1B2F",
+        "1B2G",
+        "1B2H",
+        "1B3",
+        "1B3A",
+        "1B3B",
+        "1B3C",
+        "1B3D",
+        "1B3E",
+        "1B3F",
+        "1B3G",
+        "1B3H",
+        "1B4",
+        "1B4A",
+        "1B4B",
+        "1B4C",
+        "1B4D",
+        "1B4E",
+        "1B5",
+        "1B5A",
+        "1B5B",
+        "1B5C",
+        "1B5D",
+        "1B5E",
+        "1B6",
+        "1B6A",
+        "1B6B",
+        "1B6C",
+        "1B6D",
+        "1B6E",
+        "1B7",
+        "1B7A",
+        "1B7B",
+        "1B7C",
+        "1B7D",
+        "1B7E",
+        "1B8",
+        "1B8A",
+        "1B8B",
+        "1B8C",
+        "1B8D",
+        "1B8E",
+        "1B9",
+        "1B9A",
+        "1B9B",
+        "1B9C",
+        "1B9D",
+        "1B9E"
+      ]
+    }
+  },
+  "2": {
+    "AIML": {
+      "branch": "AIML",
+      "code": "X",
+      "name": "Artificial Intelligence & Machine Learning",
+      "batches": [
+        "2X1",
+        "2X1A",
+        "2X1B",
+        "2X1C",
+        "2X1D",
+        "2X2",
+        "2X2A",
+        "2X2B",
+        "2X2C",
+        "2X2D",
+        "2X2E"
+      ]
+    },
+    "BME": {
+      "branch": "BME",
+      "code": "J",
+      "name": "Biomedical Engineering",
+      "batches": [
+        "2J1",
+        "2J1A"
+      ]
+    },
+    "BT": {
+      "branch": "BT",
+      "code": "G",
+      "name": "Biotechnology",
+      "batches": [
+        "2G1",
+        "2G1A",
+        "2G1B",
+        "2G1C",
+        "2G1D"
+      ]
+    },
+    "CCA": {
+      "branch": "CCA",
+      "code": "U",
+      "name": "Civil with Computer Applications",
+      "batches": [
+        "2U1",
+        "2U1A"
+      ]
+    },
+    "CHE": {
+      "branch": "CHE",
+      "code": "A",
+      "name": "Chemical Engineering",
+      "batches": [
+        "2A1",
+        "2A1A",
+        "2A1B"
+      ]
+    },
+    "CIE": {
+      "branch": "CIE",
+      "code": "B",
+      "name": "Civil Engineering",
+      "batches": [
+        "2B1",
+        "2B1A",
+        "2B1B",
+        "2B1C"
+      ]
+    },
+    "COBS": {
+      "branch": "COBS",
+      "code": "R",
+      "name": "Computer Science & Business Systems",
+      "batches": [
+        "2R1",
+        "2R1A",
+        "2R1B",
+        "2R1C"
+      ]
+    },
+    "COE": {
+      "branch": "COE",
+      "code": "C",
+      "name": "Computer Engineering",
+      "batches": [
+        "2 TCD",
+        "2 UNSW",
+        "2 UOQ",
+        "2C1",
+        "2C1A",
+        "2C1B",
+        "2C1C",
+        "2C1D",
+        "2C1E",
+        "2C1F",
+        "2C1G",
+        "2C1H",
+        "2C2",
+        "2C2A",
+        "2C2B",
+        "2C2C",
+        "2C2D",
+        "2C2E",
+        "2C3",
+        "2C3A",
+        "2C3B",
+        "2C3C",
+        "2C3D",
+        "2C3E",
+        "2C4",
+        "2C4A",
+        "2C4B",
+        "2C4C",
+        "2C4D",
+        "2C4E",
+        "2C5",
+        "2C5A",
+        "2C5B",
+        "2C5C",
+        "2C5D",
+        "2C5E",
+        "2C6",
+        "2C6A",
+        "2C6B",
+        "2C6C",
+        "2C6D",
+        "2C6E",
+        "2C7",
+        "2C7A",
+        "2C7B",
+        "2C7C",
+        "2C7D",
+        "2C7E",
+        "2C8",
+        "2C8A",
+        "2C8B",
+        "2Q4A",
+        "2Q4B"
+      ]
+    },
+    "COPC": {
+      "branch": "COPC",
+      "code": "Q",
+      "name": "Computer Science (Patiala)",
+      "batches": [
+        "2Q1",
+        "2Q1A",
+        "2Q1B",
+        "2Q1C",
+        "2Q1D",
+        "2Q1E",
+        "2Q2",
+        "2Q2A",
+        "2Q2B",
+        "2Q2C",
+        "2Q2D",
+        "2Q2E",
+        "2Q3",
+        "2Q3A",
+        "2Q3B",
+        "2Q3C",
+        "2Q3D",
+        "2Q3E"
+      ]
+    },
+    "ECE": {
+      "branch": "ECE",
+      "code": "F",
+      "name": "Electronics & Communication",
+      "batches": [
+        "2F1",
+        "2F1A",
+        "2F1B",
+        "2F1C",
+        "2F2",
+        "2F2A",
+        "2F2B",
+        "2F2C",
+        "2F3",
+        "2F3A",
+        "2F3B",
+        "2F3C"
+      ]
+    },
+    "EEC": {
+      "branch": "EEC",
+      "code": "S",
+      "name": "Electrical & Computer Engineering",
+      "batches": [
+        "2S1",
+        "2S1A",
+        "2S1B",
+        "2S1C",
+        "2S1D",
+        "2S1E"
+      ]
+    },
+    "EIC": {
+      "branch": "EIC",
+      "code": "E",
+      "name": "Electronics & Instrumentation",
+      "batches": [
+        "2E1",
+        "2E1A",
+        "2E1B",
+        "2E1C",
+        "2E1D"
+      ]
+    },
+    "ELE": {
+      "branch": "ELE",
+      "code": "D",
+      "name": "Electrical Engineering",
+      "batches": [
+        "2D1",
+        "2D1A",
+        "2D1B",
+        "2D1C",
+        "2D1D"
+      ]
+    },
+    "ENC": {
+      "branch": "ENC",
+      "code": "O",
+      "name": "Electronics & Computer Engineering",
+      "batches": [
+        "2O1",
+        "2O1A",
+        "2O1B",
+        "2O1C",
+        "2O1D",
+        "2O1E",
+        "2O2",
+        "2O2A",
+        "2O2B",
+        "2O2C",
+        "2O2D",
+        "2O2E",
+        "2O3",
+        "2O3A",
+        "2O3B",
+        "2O3C",
+        "2O3D"
+      ]
+    },
+    "EVD": {
+      "branch": "EVD",
+      "code": "V",
+      "name": "VLSI Design & Technology",
+      "batches": [
+        "2V1",
+        "2V1A",
+        "2V1B",
+        "2V1C",
+        "2V1D"
+      ]
+    },
+    "MEC": {
+      "branch": "MEC",
+      "code": "I",
+      "name": "Mechatronics Engineering",
+      "batches": [
+        "2I1",
+        "2I1A",
+        "2I1B",
+        "2I1C",
+        "2I1D"
+      ]
+    },
+    "MEE": {
+      "branch": "MEE",
+      "code": "H",
+      "name": "Mechanical Engineering",
+      "batches": [
+        "2H1",
+        "2H1A",
+        "2H1B",
+        "2H1C",
+        "2H2",
+        "2H2A",
+        "2H2B",
+        "2H2C",
+        "2W1A",
+        "2W1B",
+        "2W1C",
+        "2W1D"
+      ]
+    }
+  },
+  "3": {
+    "AIML": {
+      "branch": "AIML",
+      "code": "X",
+      "name": "Artificial Intelligence & Machine Learning",
+      "batches": [
+        "3X1",
+        "3X1A",
+        "3X1B",
+        "3X1C",
+        "3X1D",
+        "3X1E"
+      ]
+    },
+    "BME": {
+      "branch": "BME",
+      "code": "J",
+      "name": "Biomedical Engineering",
+      "batches": [
+        "3J1",
+        "3J1A"
+      ]
+    },
+    "BT": {
+      "branch": "BT",
+      "code": "G",
+      "name": "Biotechnology",
+      "batches": [
+        "3G1",
+        "3G1A",
+        "3G1B",
+        "3G1C",
+        "3G1D"
+      ]
+    },
+    "CCA": {
+      "branch": "CCA",
+      "code": "U",
+      "name": "Civil with Computer Applications",
+      "batches": [
+        "3U1",
+        "3U1A"
+      ]
+    },
+    "CHE": {
+      "branch": "CHE",
+      "code": "A",
+      "name": "Chemical Engineering",
+      "batches": [
+        "3A1",
+        "3A1A",
+        "3A1B"
+      ]
+    },
+    "CIE": {
+      "branch": "CIE",
+      "code": "B",
+      "name": "Civil Engineering",
+      "batches": [
+        "3B1",
+        "3B1A",
+        "3B1B",
+        "3B1C"
+      ]
+    },
+    "COBS": {
+      "branch": "COBS",
+      "code": "R",
+      "name": "Computer Science & Business Systems",
+      "batches": [
+        "3R1",
+        "3R1A",
+        "3R1B",
+        "3R1C"
+      ]
+    },
+    "COE": {
+      "branch": "COE",
+      "code": "C",
+      "name": "Computer Engineering",
+      "batches": [
+        "3C1",
+        "3C1A",
+        "3C1B",
+        "3C1C",
+        "3C1D",
+        "3C1E",
+        "3C1F",
+        "3C1G",
+        "3C1H",
+        "3C2",
+        "3C2A",
+        "3C2B",
+        "3C2C",
+        "3C2D",
+        "3C2E",
+        "3C3",
+        "3C3A",
+        "3C3B",
+        "3C3C",
+        "3C3D",
+        "3C3E",
+        "3C4",
+        "3C4A",
+        "3C4B",
+        "3C4C",
+        "3C4D",
+        "3C4E",
+        "3C5",
+        "3C5A",
+        "3C5B",
+        "3C5C",
+        "3C5D",
+        "3C5E",
+        "3C6",
+        "3C6A",
+        "3C6B",
+        "3C6C",
+        "3C6D",
+        "3C6E",
+        "3C7",
+        "3C7A",
+        "3C7B",
+        "3C7C",
+        "3C7D",
+        "3C7E",
+        "3C81A",
+        "3C81B"
+      ]
+    },
+    "COPC": {
+      "branch": "COPC",
+      "code": "Q",
+      "name": "Computer Science (Patiala)",
+      "batches": [
+        "3Q1",
+        "3Q1A",
+        "3Q1B",
+        "3Q1C",
+        "3Q1D",
+        "3Q1E",
+        "3Q2",
+        "3Q2A",
+        "3Q2B",
+        "3Q2C",
+        "3Q2D",
+        "3Q2E",
+        "3Q3",
+        "3Q3A",
+        "3Q3B",
+        "3Q3C",
+        "3Q3D",
+        "3Q3E",
+        "3Q4A",
+        "LEET",
+        "LEETA"
+      ]
+    },
+    "COSE": {
+      "branch": "COSE",
+      "code": "P",
+      "name": "Computer Science & Engineering",
+      "batches": [
+        "3P1",
+        "3P1A",
+        "3P1B",
+        "3P1C",
+        "3P1D"
+      ]
+    },
+    "ECE": {
+      "branch": "ECE",
+      "code": "F",
+      "name": "Electronics & Communication",
+      "batches": [
+        "3F1",
+        "3F1A",
+        "3F1B",
+        "3F1C",
+        "3F1D",
+        "3F2",
+        "3F2A",
+        "3F2B",
+        "3F2C",
+        "3F3",
+        "3F3A",
+        "3F3B",
+        "3F3C"
+      ]
+    },
+    "EEC": {
+      "branch": "EEC",
+      "code": "S",
+      "name": "Electrical & Computer Engineering",
+      "batches": [
+        "3S1",
+        "3S1A",
+        "3S1B",
+        "3S1C",
+        "3S1D",
+        "3S1E"
+      ]
+    },
+    "EIC": {
+      "branch": "EIC",
+      "code": "E",
+      "name": "Electronics & Instrumentation",
+      "batches": [
+        "3E1",
+        "3E1A",
+        "3E1B"
+      ]
+    },
+    "ELE": {
+      "branch": "ELE",
+      "code": "D",
+      "name": "Electrical Engineering",
+      "batches": [
+        "3D1",
+        "3D1A",
+        "3D1B",
+        "3D1C"
+      ]
+    },
+    "ENC": {
+      "branch": "ENC",
+      "code": "O",
+      "name": "Electronics & Computer Engineering",
+      "batches": [
+        "3O1",
+        "3O1A",
+        "3O1B",
+        "3O1C",
+        "3O1D",
+        "3O2",
+        "3O2A",
+        "3O2B",
+        "3O2C",
+        "3O2D",
+        "3O3",
+        "3O3A",
+        "3O3B",
+        "3O3C",
+        "3O3D"
+      ]
+    },
+    "EVD": {
+      "branch": "EVD",
+      "code": "V",
+      "name": "VLSI Design & Technology",
+      "batches": [
+        "3V1",
+        "3V1A",
+        "3V1B",
+        "3V1C"
+      ]
+    },
+    "MEC": {
+      "branch": "MEC",
+      "code": "I",
+      "name": "Mechatronics Engineering",
+      "batches": [
+        "3I1",
+        "3I1A",
+        "3I1B",
+        "3I1C",
+        "3W1",
+        "3W1A",
+        "3W1B",
+        "3W1C",
+        "3W1D"
+      ]
+    },
+    "MEE": {
+      "branch": "MEE",
+      "code": "H",
+      "name": "Mechanical Engineering",
+      "batches": [
+        "3H1",
+        "3H1A",
+        "3H1B",
+        "3H1C",
+        "3H2",
+        "3H2A",
+        "3H2B",
+        "3H2C"
+      ]
+    }
+  },
+  "4": {
+    "BME": {
+      "branch": "BME",
+      "code": "J",
+      "name": "Biomedical Engineering",
+      "batches": [
+        "4J1",
+        "4J1A"
+      ]
+    },
+    "BT": {
+      "branch": "BT",
+      "code": "G",
+      "name": "Biotechnology",
+      "batches": [
+        "4G1",
+        "4G1A",
+        "4G1B"
+      ]
+    },
+    "COBS": {
+      "branch": "COBS",
+      "code": "R",
+      "name": "Computer Science & Business Systems",
+      "batches": [
+        "4R1",
+        "4R1A",
+        "4R1B",
+        "4R1C"
+      ]
+    },
+    "COE": {
+      "branch": "COE",
+      "code": "C",
+      "name": "Computer Engineering",
+      "batches": [
+        "4C1",
+        "4C1A",
+        "4C1B",
+        "4C1C",
+        "4C1D",
+        "4C1E",
+        "4C1F",
+        "4C1G",
+        "4C1H",
+        "4C1I",
+        "4C1Z",
+        "4C2",
+        "4C2A",
+        "4C2B",
+        "4C2C",
+        "4C2D",
+        "4C2E",
+        "4C2F",
+        "4C2G",
+        "4C2H",
+        "4C2I",
+        "4C2Z",
+        "4C3",
+        "4C3A",
+        "4C3B",
+        "4C3C",
+        "4C3D",
+        "4C3E",
+        "4C3F",
+        "4C3G",
+        "4C3H",
+        "4C3I",
+        "4C3Z",
+        "4C4",
+        "4C4A",
+        "4C4B",
+        "4C4C",
+        "4C4D",
+        "4C4E",
+        "4C4F",
+        "4C4G",
+        "4C4H"
+      ]
+    },
+    "COPC": {
+      "branch": "COPC",
+      "code": "Q",
+      "name": "Computer Science (Patiala)",
+      "batches": [
+        "4Q1",
+        "4Q1A",
+        "4Q1B",
+        "4Q1C",
+        "4Q1D",
+        "4Q1E",
+        "4Q1F",
+        "4Q1G",
+        "4Q1H",
+        "4Q2",
+        "4Q2A",
+        "4Q2B",
+        "4Q2C",
+        "4Q2D",
+        "4Q2E",
+        "4Q2F",
+        "4Q2G",
+        "4Q2H"
+      ]
+    },
+    "ECE": {
+      "branch": "ECE",
+      "code": "F",
+      "name": "Electronics & Communication",
+      "batches": [
+        "4F1",
+        "4F1A",
+        "4F1B",
+        "4F1C",
+        "4F1D",
+        "4F2",
+        "4F2A",
+        "4F2B",
+        "4F2C",
+        "4F2D"
+      ]
+    },
+    "EEC": {
+      "branch": "EEC",
+      "code": "S",
+      "name": "Electrical & Computer Engineering",
+      "batches": [
+        "4S1",
+        "4S1A",
+        "4S1B",
+        "4S1C",
+        "4S1D",
+        "4S1E"
+      ]
+    },
+    "EIC": {
+      "branch": "EIC",
+      "code": "E",
+      "name": "Electronics & Instrumentation",
+      "batches": [
+        "4E1",
+        "4E1A",
+        "4E1B"
+      ]
+    },
+    "ELE": {
+      "branch": "ELE",
+      "code": "D",
+      "name": "Electrical Engineering",
+      "batches": [
+        "4D1",
+        "4D1A",
+        "4D1B",
+        "4D1C",
+        "4D1D"
+      ]
+    },
+    "ENC": {
+      "branch": "ENC",
+      "code": "O",
+      "name": "Electronics & Computer Engineering",
+      "batches": [
+        "4O1",
+        "4O1A",
+        "4O1B",
+        "4O1C",
+        "4O1D",
+        "4O1E",
+        "4O1F",
+        "4O2",
+        "4O2A",
+        "4O2B",
+        "4O2C",
+        "4O2D",
+        "4O2E"
+      ]
+    },
+    "EVD": {
+      "branch": "EVD",
+      "code": "V",
+      "name": "VLSI Design & Technology",
+      "batches": [
+        "4V1",
+        "4V1A",
+        "4V1B",
+        "4V1C"
+      ]
+    },
+    "MEC": {
+      "branch": "MEC",
+      "code": "I",
+      "name": "Mechatronics Engineering",
+      "batches": [
+        "4I1",
+        "4I1A",
+        "4I1B",
+        "4I1C",
+        "4W1",
+        "4W1A",
+        "4W1B",
+        "4W1C"
+      ]
+    },
+    "MEE": {
+      "branch": "MEE",
+      "code": "H",
+      "name": "Mechanical Engineering",
+      "batches": [
+        "4H1",
+        "4H1A",
+        "4H2",
+        "4H2A"
+      ]
+    }
+  }
+}

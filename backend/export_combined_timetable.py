@@ -27,7 +27,8 @@ async def generate_combined():
             t.classroom_id AS "Classroom",
             cr.block AS "Block",
             t.faculty_code AS "Faculty Code",
-            COALESCE(i.full_name, '') AS "Faculty Name"
+            COALESCE(i.full_name, '') AS "Faculty Name",
+            COALESCE(t.status, '') AS "Status"
         FROM timetable t
         LEFT JOIN batch b ON t.batch_id = b.batch_id
         LEFT JOIN lecture_group lg ON t.group_id = lg.group_id

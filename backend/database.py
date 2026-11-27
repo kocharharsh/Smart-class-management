@@ -2,9 +2,12 @@ import os
 import asyncpg
 from dotenv import load_dotenv
 
+# Ensure .env is loaded regardless of working directory
+env_path = os.path.join(os.path.dirname(__file__), ".env")
+load_dotenv(env_path)
 load_dotenv()
 
-DATABASE_URL = os.getenv("DATABASE_URL")
+DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://postgres:harsh246@localhost:5432/Class_management")
 
 class Database:
     def __init__(self):
